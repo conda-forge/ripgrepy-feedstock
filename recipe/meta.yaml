@@ -1,13 +1,13 @@
 {% set name = "ripgrepy" %}
-{% set version = "2.0.0" %}
+{% set version = "2.3.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/ripgrepy-{{ version }}.tar.gz
-  sha256: 6dd871bafe859301097354d1f171540fbc9bd38d3f8f52f8a196dc28522085da
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ripgrepy-{{ version }}.tar.gz
+  sha256: 71846224f9cdeb90d0989ce435a0d54cfef423f148369d436d7b2117433e98e0
 
 build:
   noarch: python
